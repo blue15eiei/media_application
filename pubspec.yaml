@@ -1,0 +1,44 @@
+name: mediaburapha
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+ 
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.5.1
+  video_player: ^2.10.0
+  webview_flutter: ^4.13.0
+  flutter_launcher_icons: ^0.14.4
+ 
+flutter_icons:
+    android: true
+    ios: true
+    image_path: "assets/icon/icon.png"
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+ 
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/video/drip.mp4
+    - assets/icon/icon.png
+    - assets/pic/cat.jpg
+    - assets/pic/dieforyou.jpg
+    - assets/pic/dog.jpg
+    - assets/pic/lion.jpg
+    - assets/pic/mudeng.jpg
+    - assets/pic/whereisthelove.jpg
+    - assets/pic/zebra.jpg
+    - assets/sound/cat.mp3
+    - assets/sound/dieforyou.mp3
+    - assets/sound/dog.mp3
+    - assets/sound/lion.mp3
+    - assets/sound/mudeng.mp3
+    - assets/sound/whereisthelove.mp3
+    - assets/sound/zebra.mp3
